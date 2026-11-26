@@ -108,7 +108,7 @@ repos:
           (?x)^(
             libs/asm.h
           )$
-  - repo: https://review.elvees.com/pre-commit-hooks
+  - repo: ssh://gerrit.elvees.com:29418/tools/pre-commit-hooks
     rev: f545d1526c53395be9f24d54a91f82b63b33bede
     hooks:
       - id: check-copyright
