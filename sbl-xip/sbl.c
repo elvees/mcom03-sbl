@@ -95,6 +95,8 @@ int main(void)
 
 	printf(PREFIX " " BUILD_VERSION_STR "\n");
 
+	printf("LSP1 pads voltage: %s\n", lsp1_pads_voltage_get_str());
+
 #ifdef WDT_ENABLE
 	wdt_dev_t *wdt = wdt_get_instance();
 

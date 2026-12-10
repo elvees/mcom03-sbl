@@ -80,6 +80,8 @@ int main(int argc, char **argv)
 
 	printf(PREFIX " " BUILD_VERSION_STR "\n");
 
+	printf("LSP1 pads voltage: %s\n", lsp1_pads_voltage_get_str());
+
 	wdt_dev_t *wdt = wdt_get_instance();
 
 	// Initialize and configure the watchdog
