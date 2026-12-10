@@ -233,3 +233,18 @@ int lsp1_timer_register(bool do_hw_init, uint64_t timebase_us, bool do_irq_init)
 
 	return timer_register_hw(&hw);
 }
+
+bool lsp1_pads_voltage_is_1v8()
+{
+	lsp1_urb_regs_t *urb = lsp1_get_urb_registers();
+	uint8_t gpio1_v18_v18 = urb->gpio1_v18 & BIT(0);
+	return gpio1_v18_v18;
+}
+
+char *lsp1_pads_voltage_get_str()
+{
+	if (lsp1_pads_voltage_is_1v8())
+		return "1v8";
+	else
+		return "3v3";
+}
