@@ -1,8 +1,6 @@
-FROM docker.io/library/rockylinux:9
+FROM harbor.elvees.com/nto7/rockylinux:9
 
-RUN dnf update -y && \
-    dnf install -y dnf-plugins-core epel-release && \
-    dnf install -y \
+RUN dnf install -y \
         cmake \
         gcc \
         gdb \
